@@ -1,0 +1,225 @@
+:root {
+  --color-fondo: #0f172a;
+  --color-texto: #e2e8f0;
+  --color-acento: #38bdf8;
+  --color-tarjeta: #1e293b;
+}
+body {
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: var(--color-texto);
+  font-family: 'Poppins', sans-serif;
+}
+img {
+  width: 200px;
+  height: auto;
+}
+#fuera-del-codigo {
+  padding: 80px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#fuera-del-codigo h2 {
+  color: var(--color-acento);
+  margin-bottom: 32px;
+}
+#proyectos {
+  padding: 80px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+#proyectos h2 {
+  color: var(--color-acento);
+  margin-bottom: 32px;
+}
+
+.lista-proyectos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tarjeta {
+  background-color: var(--color-tarjeta);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.25);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.tarjeta h3 {
+  color: var(--color-acento);
+  margin-bottom: 8px;
+}
+header {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 100;
+}
+header h1 {
+  color: var(--color-acento);
+  font-size: 1.5rem;
+}
+header nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+header nav a {
+  color: var(--color-texto);
+  text-decoration: none;
+  font-weight: 500;
+}
+header nav a:hover {
+  color: var(--color-acento);
+}
+#sobre-mi {
+  padding: 80px 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+#sobre-mi h2 {
+  color: var(--color-acento);
+  margin-bottom: 24px;
+}
+.contenido-sobre-mi {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.contenido-sobre-mi img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  animation: flotar 3s ease-in-out infinite;
+}
+.contenido-sobre-mi p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+#contacto {
+  padding: 80px 40px;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#contacto h2 {
+  color: var(--color-acento);
+  margin-bottom: 12px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: var(--color-acento);
+  color: var(--color-fondo);
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 20px 0;
+  animation: latir 2s ease-in-out infinite;
+}
+
+.boton:hover {
+  opacity: 0.85;
+}
+
+.redes {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  margin-top: 16px;
+}
+
+.redes a {
+  display: inline-block;
+  color: var(--color-texto);
+  text-decoration: none;
+  border: 1px solid var(--color-acento);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.redes a:hover {
+  background-color: var(--color-acento);
+  color: var(--color-fondo);
+}
+@keyframes flotar {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+@keyframes latir {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.oculto {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.25;
+  z-index: -1;
+}
+
+.blob-1 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-acento);
+  top: -100px;
+  right: -100px;
+}
+
+.blob-2 {
+  width: 350px;
+  height: 350px;
+  background: #7c3aed;
+  bottom: 10%;
+  left: -100px;
+}
