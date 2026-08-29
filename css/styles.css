@@ -1,11 +1,11 @@
 :root {
-  --color-fondo: #0f172a;
-  --color-texto: #e2e8f0;
-  --color-acento: #38bdf8;
-  --color-tarjeta: #1e293b;
+  --color-fondo: #fafafa;
+  --color-texto: #1a1a1a;
+  --color-acento: #18181b;
+  --color-tarjeta: #ffffff;
 }
 body {
-  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  background: linear-gradient(135deg, #fafafa, #f4f4f5);
   color: var(--color-texto);
   font-family: 'Poppins', sans-serif;
 }
@@ -43,15 +43,15 @@ img {
   background-color: var(--color-tarjeta);
   padding: 24px;
   border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);
-  border: 1px solid rgba(56, 189, 248, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.08);
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .tarjeta:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.25);
-  border-color: rgba(56, 189, 248, 0.3);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 0, 0, 0.15);
 }
 
 .tarjeta h3 {
@@ -59,7 +59,7 @@ img {
   margin-bottom: 8px;
 }
 header {
-  background: rgba(30, 41, 59, 0.6);
+  background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   padding: 20px 40px;
@@ -68,7 +68,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   z-index: 100;
 }
 header h1 {
@@ -110,8 +110,8 @@ header nav a:hover {
   object-position: center;
   flex-shrink: 0;
   background: rgba(255, 255, 255, 0.05);
-  border: 3px solid rgba(56, 189, 248, 0.7);
-  box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.12);
   animation: flotar 3s ease-in-out infinite;
 }
 .contenido-sobre-mi p {
@@ -133,7 +133,7 @@ header nav a:hover {
 .boton {
   display: inline-block;
   background-color: var(--color-acento);
-  color: var(--color-fondo);
+  color: #ffffff;
   padding: 14px 32px;
   border-radius: 8px;
   text-decoration: none;
@@ -207,15 +207,15 @@ header nav a:hover {
 .blob {
   position: fixed;
   border-radius: 50%;
-  filter: blur(80px);
-  opacity: 0.25;
+  filter: blur(100px);
+  opacity: 0.06;
   z-index: -1;
 }
 
 .blob-1 {
   width: 400px;
   height: 400px;
-  background: var(--color-acento);
+  background: #18181b;
   top: -100px;
   right: -100px;
 }
@@ -223,7 +223,7 @@ header nav a:hover {
 .blob-2 {
   width: 350px;
   height: 350px;
-  background: #7c3aed;
+  background: #52525b;
   bottom: 10%;
   left: -100px;
 }
